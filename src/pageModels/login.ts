@@ -12,6 +12,7 @@ export const createPage = (page: Page) => {
       buttons: {
         login: page.locator('input#login-button'),
       },
+      errorMessage: page.locator('[data-test="error"]'),
     },
   };
   const helpers = {
